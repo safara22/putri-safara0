@@ -1,231 +1,159 @@
-# Flowchart Website Portofolio Putri Safara
+# 📊 Flowchart Website Portofolio Putri Safara
 
 ## 🏗️ Struktur Website
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    WEBSITE PORTFOLIO PUTRI SAFARA            │
-│                     Bendahara Umum OSIS SMKN 1 LIWA         │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                        NAVIGATION                           │
-│  Putri Safara | About | Hobbies | Portfolio | Contact      │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      HERO SECTION                          │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │ Background: Mountain Silhouette + Floating Clouds  │   │
-│  │                                                     │   │
-│  │  ┌─────────────┐                                    │   │
-│  │  │ Profile Pic │  "Hi, I'm Putri Safara 🌸"        │   │
-│  │  │ (ImgBB URL) │  Bendahara Umum OSIS SMKN 1 LIWA  │   │
-│  │  │ + Glow FX   │  A calm soul who finds peace...    │   │
-│  │  └─────────────┘                                    │   │
-│  │                                                     │   │
-│  │  [Explore My Story] Button                          │   │
-│  └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      ABOUT SECTION                         │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │ Background: White + Wave Pattern                    │   │
-│  │                                                     │   │
-│  │ Text Content:                    Book Illustration: │   │
-│  │ • About Me Title                  ┌─────────────┐   │   │
-│  │ • Deskripsi Formal                │ Animated    │   │   │
-│  │ • Nature Lover + Book Enthusiast  │ Book with   │   │   │
-│  │                                   │ Floating    │   │   │
-│  │                                   │ Pages       │   │   │
-│  │                                   └─────────────┘   │   │
-│  └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                     HOBBY SECTION                          │
-│  Background: Gradient Pink → White → Green                 │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │                My Hobbies Title                     │   │
-│  │                                                     │   │
-│  │ ┌─────────────────┐    ┌─────────────────┐        │   │
-│  │ │ Exploring       │    │ Reading Books   │        │   │
-│  │ │ Mountains       │    │                 │        │   │
-│  │ │                 │    │                 │        │   │
-│  │ │ Mountain SVG    │    │ Book Stack      │        │   │
-│  │ │ + Floating FX   │    │ + Floating FX   │        │   │
-│  │ └─────────────────┘    └─────────────────┘        │   │
-│  └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    PORTFOLIO SECTION                       │
-│  Background: White + Decorative Elements                   │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │                My Portfolio Title                  │   │
-│  │                                                     │   │
-│  │ ┌─────────┐ ┌─────────┐ ┌─────────┐ ┌─────────┐   │   │
-│  │ │Kegiatan │ │Kegiatan │ │Prestasi │ │Galeri   │   │   │
-│  │ │OSIS     │ │Sekolah   │ │&        │ │Foto     │   │   │
-│  │ │         │ │          │ │Pencapaian│ │         │   │   │
-│  │ │• Rapat  │ │• Upacara │ │• Bendahara│ │• Foto   │   │   │
-│  │ │• Keuangan│ │• Ekstra │ │• Siswi   │ │• Momen  │   │   │
-│  │ │• Event  │ │• Seminar │ │• Partisipasi│ │• Kenangan│   │   │
-│  │ └─────────┘ └─────────┘ └─────────┘ └─────────┘   │   │
-│  │                                                     │   │
-│  │              [Hubungi Saya] Button                  │   │
-│  └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                     CONTACT SECTION                        │
-│  Background: Gradient + Floating Particles (Stars/Leaves) │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │              Let's Connect 🌸 Title                 │   │
-│  │                                                     │   │
-│  │ Contact Info:                    Contact Form:      │   │
-│  │ ┌─────────────────────────┐    ┌─────────────────┐ │   │
-│  │ │ Get In Touch            │    │ Send Message    │ │   │
-│  │ │                         │    │                 │ │   │
-│  │ │ 📧 Email                │    │ Name Input      │ │   │
-│  │ │ 📍 Lokasi               │    │ Email Input     │ │   │
-│  │ │ 🏫 Sekolah              │    │ Message Textarea│ │   │
-│  │ │ 👑 Posisi               │    │                 │ │   │
-│  │ │                         │    │ [Send Message]  │ │   │
-│  │ │ "Ketenangan gunung..."  │    └─────────────────┘ │   │
-│  │ └─────────────────────────┘                        │   │
-│  └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                                │
-                                ▼
-┌─────────────────────────────────────────────────────────────┐
-│                        FOOTER                               │
-│  Background: Gradient Pink → White → Green                 │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │                Putri Safara                         │   │
-│  │        Bendahara Umum OSIS SMKN 1 LIWA             │   │
-│  │                                                     │   │
-│  │            🌸 📚 🏔️ (Animated)                     │   │
-│  │                                                     │   │
-│  │              © 2024 Putri Safara                    │   │
-│  └─────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
+```mermaid
+graph TD
+    A[Website Portofolio Putri Safara] --> B[Navigation]
+    B --> C[Hero Section]
+    B --> D[About Section]
+    B --> E[Hobby Section]
+    B --> F[Portfolio Section]
+    B --> G[Contact Section]
+    B --> H[Footer]
+    
+    C --> C1[Background Mountains]
+    C --> C2[Profile Photo]
+    C --> C3[Main Text]
+    C --> C4[CTA Button]
+    
+    D --> D1[About Text]
+    D --> D2[Book Illustration]
+    D --> D3[Decorative Elements]
+    
+    E --> E1[Exploring Mountains Card]
+    E --> E2[Reading Books Card]
+    
+    F --> F1[OSIS Activities]
+    F --> F2[School Activities]
+    F --> F3[Achievements]
+    F --> F4[Photo Gallery]
+    
+    G --> G1[Contact Info]
+    G --> G2[Contact Form]
+    G --> G3[Floating Particles]
 ```
 
-## 🔄 Alur Interaksi
+## 🔄 Alur Interaksi User
 
-```
-User Mengakses Website
-         │
-         ▼
-┌─────────────────┐
-│   Hero Section   │
-│   (Landing)      │
-└─────────────────┘
-         │
-         ▼
-┌─────────────────┐
-│ Navigation Menu │
-│ - About         │
-│ - Hobbies       │
-│ - Portfolio     │
-│ - Contact       │
-└─────────────────┘
-         │
-         ▼
-┌─────────────────┐
-│ Smooth Scroll   │
-│ ke Section      │
-│ yang Dipilih    │
-└─────────────────┘
-         │
-         ▼
-┌─────────────────┐
-│ Framer Motion   │
-│ Animations:     │
-│ - Fade In       │
-│ - Slide Up      │
-│ - Hover Effects │
-└─────────────────┘
+```mermaid
+flowchart LR
+    A[User Mengakses Website] --> B[Hero Section Load]
+    B --> C[Navigation Menu]
+    C --> D{User Klik Menu}
+    D -->|About| E[Smooth Scroll ke About]
+    D -->|Hobbies| F[Smooth Scroll ke Hobbies]
+    D -->|Portfolio| G[Smooth Scroll ke Portfolio]
+    D -->|Contact| H[Smooth Scroll ke Contact]
+    
+    E --> I[Framer Motion Animation]
+    F --> I
+    G --> I
+    H --> I
+    
+    I --> J[Section Visible]
+    J --> K[User Interaction]
+    K --> L[Form Submit / Button Click]
 ```
 
 ## 🎨 Sistem Warna & Font
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    COLOR PALETTE                            │
-│                                                             │
-│ Primary: #FFFFFF (White)                                   │
-│ Accent 1: #F8C8DC (Pink Soft)                              │
-│ Accent 2: #E6E6FA (Purple Gray)                            │
-│ Accent 3: #6B8E72 (Green Soft)                             │
-└─────────────────────────────────────────────────────────────┘
-
-┌─────────────────────────────────────────────────────────────┐
-│                      TYPOGRAPHY                            │
-│                                                             │
-│ Headers: Playfair Display (Elegant & Feminine)             │
-│ Body Text: Poppins (Modern & Readable)                     │
-└─────────────────────────────────────────────────────────────┘
-```
-
-## 🖼️ Foto Profil System
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    PHOTO SYSTEM                             │
-│                                                             │
-│ Primary URL: https://ibb.co.com/jv3yLrWz                   │
-│                                                             │
-│ Fallback URLs:                                              │
-│ 1. https://ibb.co/jv3yLrWz.jpg                            │
-│ 2. https://i.ibb.co/jv3yLrWz/safara.jpg                   │
-│ 3. https://ibb.co/jv3yLrWz                                │
-│ 4. https://i.ibb.co/jv3yLrWz.jpg                          │
-│                                                             │
-│ Final Fallback: 🌸 Emoji                                   │
-└─────────────────────────────────────────────────────────────┘
+```mermaid
+graph LR
+    A[Color Palette] --> B[Primary: #FFFFFF]
+    A --> C[Pink Soft: #F8C8DC]
+    A --> D[Purple Gray: #E6E6FA]
+    A --> E[Green Soft: #6B8E72]
+    
+    F[Typography] --> G[Headers: Playfair Display]
+    F --> H[Body: Poppins]
 ```
 
 ## ⚙️ Teknologi Stack
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    TECH STACK                               │
-│                                                             │
-│ Frontend Framework: React 18 + TypeScript                  │
-│ Styling: Tailwind CSS                                      │
-│ Animations: Framer Motion                                  │
-│ Icons: Lucide React                                         │
-│ Build Tool: Vite                                            │
-│                                                             │
-│ Additional:                                                 │
-│ - Custom CSS Animations                                    │
-│ - Glassmorphism Effects                                    │
-│ - Responsive Design                                        │
-│ - SEO Optimized                                            │
-└─────────────────────────────────────────────────────────────┘
+```mermaid
+graph TB
+    A[Frontend Framework] --> B[React 18]
+    A --> C[TypeScript]
+    
+    D[Styling] --> E[Tailwind CSS]
+    D --> F[Custom CSS]
+    
+    G[Animations] --> H[Framer Motion]
+    G --> I[CSS Animations]
+    
+    J[Icons] --> K[Lucide React]
+    
+    L[Build Tool] --> M[Vite]
+    
+    N[Additional] --> O[Glassmorphism]
+    N --> P[Responsive Design]
+    N --> Q[SEO Optimized]
 ```
 
-## 🎯 Tujuan & Tema
+## 🖼️ Sistem Foto Profil
 
+```mermaid
+flowchart TD
+    A[Load Profile Photo] --> B{Try First URL}
+    B -->|Success| C[Display Photo]
+    B -->|Fail| D{Try Next URL}
+    D -->|Success| C
+    D -->|Fail| E{More URLs?}
+    E -->|Yes| D
+    E -->|No| F[Show Fallback Emoji 🌸]
+    
+    G[Photo Sources] --> H[Local: /safara.jpg]
+    G --> I[ImgBB URLs]
+    G --> J[Placeholder Image]
 ```
-┌─────────────────────────────────────────────────────────────┐
-│                    WEBSITE PURPOSE                          │
-│                                                             │
-│ Primary: Menampilkan profil pribadi Putri Safara          │
-│ Secondary: Menunjukkan hobi dan kegiatan organisasi        │
-│                                                             │
-│ Theme: "Ketenangan gunung, kecerdasan dari buku,           │
-│         dan keanggunan dalam setiap langkah."              │
-│                                                             │
-│ Style: Formal, Modern, Feminine, Professional               │
-└─────────────────────────────────────────────────────────────┘
+
+## 📱 Responsive Design Flow
+
+```mermaid
+graph TD
+    A[Device Detection] --> B{Mobile?}
+    B -->|Yes| C[Mobile Layout]
+    B -->|No| D{Tablet?}
+    D -->|Yes| E[Tablet Layout]
+    D -->|No| F[Desktop Layout]
+    
+    C --> G[Single Column]
+    C --> H[Stacked Cards]
+    C --> I[Mobile Navigation]
+    
+    E --> J[Two Column Grid]
+    E --> K[Medium Cards]
+    
+    F --> L[Multi Column Grid]
+    F --> M[Large Cards]
+    F --> N[Full Navigation]
 ```
+
+## 🚀 Deployment Flow
+
+```mermaid
+sequenceDiagram
+    participant Dev as Developer
+    participant Git as Git Local
+    participant GitHub as GitHub
+    participant Build as Build Process
+    participant Deploy as Deployment
+    
+    Dev->>Git: git add .
+    Dev->>Git: git commit -m "message"
+    Dev->>GitHub: git push origin main
+    GitHub->>Build: Trigger Build
+    Build->>Build: npm run build
+    Build->>Deploy: Deploy to Production
+    Deploy->>Dev: Website Live
+```
+
+---
+
+## 🌸 **Tema Keseluruhan:**
+*"Ketenangan gunung, kecerdasan dari buku, dan keanggunan dalam setiap langkah."*
+
+---
+
+**Repository:** https://github.com/safara22/putri-safara0
