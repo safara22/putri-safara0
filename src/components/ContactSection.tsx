@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Send, Star, Leaf, MapPin, Phone } from 'lucide-react';
+import { Mail, Send, Star, Leaf, MapPin } from 'lucide-react';
 
 const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({
